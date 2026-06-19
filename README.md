@@ -79,3 +79,5 @@ Excel / CSV Data Sources
  ├── 📄 DAX_Measures.txt
  ├── 📄 README.md
  └── 📂 Screenshots
+
+<img width="2597" height="1432" alt="image" src="https://github.com/user-attachments/assets/969b9dba-0041-42a4-9f74-f4b58df49d0b" />
